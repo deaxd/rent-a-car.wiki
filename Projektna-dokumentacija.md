@@ -39,10 +39,10 @@ Varaždin, travanj 2015.
 
 1. Uvod	 
 2. Projektni plan  
----2.1. Projektni tim
----2.2. Izrada plana u MS Project-u
----2.3. Proračun i budžet tima
----2.4. Ponuda naručitelju
+---2.1. Projektni tim 
+---2.2. Izrada plana u MS Project-u 
+---2.3. Proračun i budžet tima 
+---2.4. Ponuda naručitelju 
 3. Specifikacija sustava  
 ---3.1. Opis problema
 ---3.2. Opis rješenja
