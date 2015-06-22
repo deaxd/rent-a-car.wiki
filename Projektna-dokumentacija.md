@@ -58,7 +58,7 @@ Varaždin, travanj 2015.
 **4.2.5. Evidencija izvještaja  
 *4.3. Dijagram klasa  
 *4.4. ERA model  
- 
+   
 ##1. Uvod
 
 U ovom dokumentu sadržana je projektna i tehnička dokumentacija projekta. Naziv tima je KKT. Naziv repozitorija i naručitelja aplikacije je AC Prikratki iz Varaždina.
