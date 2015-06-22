@@ -39,25 +39,25 @@ Varaždin, travanj 2015.
 
 1. Uvod	 
 2. Projektni plan  
-*2.1. Projektni tim 
-*2.2. Izrada plana u MS Project-u 
-*2.3. Proračun i budžet tima 
-*2.4. Ponuda naručitelju 
-3. Specifikacija sustava  
-*3.1. Opis problema
-*3.2. Opis rješenja
-*3.3. Funkcionalnosti
-*3.4. Korištene tehnologije
+*2.1. Projektni tim  
+*2.2. Izrada plana u MS Project-u  
+*2.3. Proračun i budžet tima  
+*2.4. Ponuda naručitelju  
+3. Specifikacija sustava   
+*3.1. Opis problema  
+*3.2. Opis rješenja  
+*3.3. Funkcionalnosti  
+*3.4. Korištene tehnologije  
 4. Dizajn sustava
----4.1. Dijagram slučajeva korištenja
----4.2. Dijagrami aktivnosti
-------4.2.1. Logiranje u sustav
-------4.2.2. Iznajmljivanje vozila
-------4.2.3. Rezervacija vozila
-------4.2.4. Kreiranje računa
-------4.2.5. Evidencija izvještaja
----4.3. Dijagram klasa
----4.4. ERA model
+*4.1. Dijagram slučajeva korištenja  
+*4.2. Dijagrami aktivnosti  
+**4.2.1. Logiranje u sustav  
+**4.2.2. Iznajmljivanje vozila  
+**4.2.3. Rezervacija vozila  
+**4.2.4. Kreiranje računa  
+**4.2.5. Evidencija izvještaja  
+*4.3. Dijagram klasa  
+*4.4. ERA model  
  
 ##1. Uvod
 
